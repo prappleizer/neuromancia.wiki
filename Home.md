@@ -7,7 +7,7 @@ The following links lead to various aspects of the world.
 This worldbuilding is in service (at least for now) of a novel by the working name [[Rise of the Avariel]]. 
 
 ## Magic 
-- [[Neuromancy]] -- The practice of channeling memory into temporary manifestations (called reconstructions) in the world. 
+- Neuromancy -- The practice of channeling memory into temporary manifestations (called reconstructions) in the world. 
 	- [[Schools of Neuromancy]] -- Summary of the different schools of neuromancy, which channel different types of memories into different effects. 
 	- [[Neuromantic Terminology]] -- Definitions for technical and colloquial terms which refer to the use (and effects) of neuromancy. 
 	- [[Furarimancy]] -- a secretive form of neuromancy that involves siphoning another individual's memories.
