@@ -1,0 +1,3 @@
+The Inverted are a set of entities, thought of as gods, which were manifested by the belief of humanity. In particular, widespread, basic human fears --- of the dark, of confined spaces, of body disfigurement --- became manifest in the Inverted. 
+
+The Inverted are the most powerful entities in this world, as the fears driving them are near universal. At the end of [[The Desolation]], however, they were sealed away by the [[Avariel]] into another plane, their army of [[The Desolate]] destroyed. Locked away from the source of their power, the Inverted have waned, but liminal overlaps between the planes allows them to continue to exert some influence, occasionally raising a desolate to do their bidding, or to control a revenant. 

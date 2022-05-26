@@ -1,0 +1,7 @@
+The Desolation was a war, occuring roughly 2,000 years ago, which saw an army of champions of the Inverted known as [[The Desolate]] lay waste to the continent. The Desolate drew their power from the Inverted, though were not commanded by them; The inverted are abstract beings --- horrific, and intentful on carrying out their nature upon man --- but not military commanders. It is the champions, mortal beings which inherit power from the Inverted, who grew restless with their lot and began the war. 
+
+Humanity appeared doomed, until stories began to spread that champions would rise to protect humanity as well — champions of [[The Virtues]], who gave mankind its inherent goodness (it was of coruse the other way around). Thus were willed into existence the [[Avariel]], angelic, winged humanoids of great strength and dexterity, suited to fighting the forces of the Desolate. 
+
+It was a terrible war, but the Avariel realized that by sealing away the Inverted to another plane, they would rob the Desolate of their power. One by one, the Inverted were sealed, and the rest of the Desolate army cleaned up. 
+
+Only a small fraction of humanity on the continent remained, but it was here, at the rare joining of some avariel and humans, that neuromancy was introduced to bloodlines. 

@@ -1,0 +1,1 @@
+The Desolate are champions of the Inverted; mortal, but powerful beings of mal intent. 

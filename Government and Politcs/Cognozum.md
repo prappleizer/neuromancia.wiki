@@ -1,0 +1,3 @@
+The Cognozum, formally, the **High Priests Cognozum**, are the inner-most advisors, protectors, and scalpels of The Emperor. 
+
+Legendary and feared, the arrival of a Cognozum Priest sends shockwaves through any community. Known as extremely powerful neuoromancers, their secret is the use of [[Furarimancy]], with which they drain the memories of other supplicant priests to power their reconstructions. 

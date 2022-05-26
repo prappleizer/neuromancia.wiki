@@ -1,0 +1,1 @@
+A war 1,000 years ago in which the avariel expanded from the renstra peaks and nearly took over the continent before being pushed back and ultimately forced from the material plane. 

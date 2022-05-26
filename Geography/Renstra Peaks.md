@@ -1,0 +1,1 @@
+The Renstra Peaks are an impassible mountain range in the western edge of the continent. It is not known what lies beyond them. The peaks are the ancestral home of the [[Avariel]]. 

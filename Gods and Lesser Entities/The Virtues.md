@@ -1,0 +1,3 @@
+The Virtues are a set of entities created by humanity's belief in basic, inherent goods. These entities, such as Justice and Kindness, are more or less formless. They have less power than their sister entities, [[The Inverted]], as the fears are more universal than the virtues, but they have power nonetheless, though it waxes and wanes with humanity. 
+
+The [[Avariel]] are champions of the Virtues and draw their power (long life, neuromancy) from them. It was so discovered by them, when upon teleporting their capital to a hypothesized plane of air to escape extinction, they discovered their powers begin to weaken over time. 
