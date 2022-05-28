@@ -1,0 +1,1 @@
+Dreamstone is a crystalline substance that when crushed and inhaled (generally as a powder, through the nose), greatly enhances neuromantic capability for a short time. The Empire closely controls the production and use of this material. 
